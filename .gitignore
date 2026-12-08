@@ -1,0 +1,15 @@
+# Build + output
+/output/
+*.tmp
+__pycache__/
+*.pyc
+
+# Local env
+.env
+.venv/
+node_modules/
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
